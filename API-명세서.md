@@ -1,5 +1,12 @@
 # 📑 cluvr-chat API 명세서
 
+## 참고
+- 모든 REST API는 JWT 인증 필요(Authorization: Bearer {token})
+- WebSocket 연결 시에도 JWT 인증 필요(핸드셰이크 인터셉터)
+- 실제 반환 구조는 항상 `data` + `result` 오브젝트로 감싸짐
+- `result.status`는 HTTP status와 일치, `result.message`는 한글 메시지, `result.timestamp`는 응답 시각
+
+
 ## 1. 채팅방 생성
 
 - **URL**: `POST /api/clubs/{clubId}/chat/create`
@@ -282,9 +289,3 @@
   - WebSocket은 일반적으로 에러 메시지를 별도 채널로 브로드캐스트하거나, 서버 로그/클라이언트 핸들러에서 처리
 
 ---
-
-### 참고
-- 모든 REST API는 JWT 인증 필요(Authorization: Bearer {token})
-- WebSocket 연결 시에도 JWT 인증 필요(핸드셰이크 인터셉터)
-- 실제 반환 구조는 항상 `data` + `result` 오브젝트로 감싸짐
-- `result.status`는 HTTP status와 일치, `result.message`는 한글 메시지, `result.timestamp`는 응답 시각
