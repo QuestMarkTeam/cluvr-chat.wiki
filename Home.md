@@ -1,4 +1,10 @@
-# cluvr-chat Wiki
+## 전체적인 플로우
+![image](https://github.com/user-attachments/assets/44822a38-1547-48fd-bdbf-e41dfb984096)
+
+## 전체적인 클래스 구조
+![image](https://github.com/user-attachments/assets/6bc749bd-2ea9-41dc-81d3-6981e490dd23)
+
+---
 
 ## 📁 chat 폴더 구조 및 역할
 
@@ -140,6 +146,3 @@
 - **WebConfig** : CORS 등 웹 설정
 
 ---
-
-## 전체적인 구조
-![image](https://github.com/user-attachments/assets/44822a38-1547-48fd-bdbf-e41dfb984096)
