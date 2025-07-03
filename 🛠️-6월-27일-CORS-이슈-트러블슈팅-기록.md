@@ -78,6 +78,12 @@ import org.springframework.http.HttpMethod;
 
 ---
 
+## 참고
+ - OPTIONS는 데이터 변경이 없음, 단순히 “요청해도 되는가?“만 물어보는 용도.
+ - Spring에서 따로 처리하지 않으면 403 응답함, CORS 에러 발생 (Preflight 실패)
+
+---
+
 ## ✅ 요약 한 줄
 
 > **Spring Security에서 OPTIONS 요청을 인증 없이 허용하도록 설정하면 CORS 403 에러가 해결됩니다!**
