@@ -1,7 +1,7 @@
-## UI : 로그인 후 해당 계정이 가입한 클럽 리스트 선택 시 채팅방 리스트 화면으로 이동
+## UI : 로그인 후 해당 계정이 가입한 클럽 리스트에서 특정 클럽 선택 시 해당 클럽의 채팅방 리스트 화면으로 이동
 <img width="705" alt="image" src="https://github.com/user-attachments/assets/d494637d-a6d4-4582-aa45-2e19d81bd55c" />
 
-## UI : 채팅방 입장 후 채팅방 메세지 조회, 멤버 목록 조회, 메세지 전송 기능
+## UI : 특정 채팅방 선택 시 채팅방 화면으로 이동 - 채팅방 메세지 조회, 멤버 목록 조회, 메세지 전송 기능
 <img width="705" alt="image" src="https://github.com/user-attachments/assets/ca2568c2-570c-4e83-ae51-963a4ad49415" />
 <img width="705" alt="image" src="https://github.com/user-attachments/assets/fa0b0707-98a5-4bea-9c40-d7b5ba623c8b" />
 
